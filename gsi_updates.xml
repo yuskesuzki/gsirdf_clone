@@ -6,6 +6,13 @@
     <description>国土地理院のRDFを自動修復したフィードです。</description>
     <atom:link href="https://yuskesuzki.github.io/gsirdf_clone/gsi_updates.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>電子地形図20万の表示やファイル形式が変わりました。</title>
+      <link>http://www.gsi.go.jp/chizuhensyu/chizuhensyu41052.html</link>
+      <description />
+      <pubDate>Mon, 30 Nov 2026 03:59:00 -0000</pubDate>
+      <guid isPermaLink="true">http://www.gsi.go.jp/chizuhensyu/chizuhensyu41052.html</guid>
+    </item>
+    <item>
       <title>【採用情報】官庁訪問（経験者採用試験（係長級（事務）））【府省合同B区分】</title>
       <link>http://www.gsi.go.jp/GSI/RECRUIT/jimuBkantyouhoumon_00001.html</link>
       <description />
@@ -347,13 +354,6 @@
       <description />
       <pubDate>Wed, 01 Jul 2026 05:00:00 -0000</pubDate>
       <guid isPermaLink="true">http://www.gsi.go.jp/bousaichiri/lc_topic_20260701_00001.html</guid>
-    </item>
-    <item>
-      <title>企画展｢昭和100年 国土地理院の測量と地図｣を開催</title>
-      <link>http://www.gsi.go.jp/kohokocho/kohokocho65063.html</link>
-      <description />
-      <pubDate>Tue, 30 Jun 2026 05:00:00 -0000</pubDate>
-      <guid isPermaLink="true">http://www.gsi.go.jp/kohokocho/kohokocho65063.html</guid>
     </item>
   </channel>
 </rss>
