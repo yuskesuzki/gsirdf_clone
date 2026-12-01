@@ -6,6 +6,13 @@
     <description>国土地理院のRDFを自動修復したフィードです。</description>
     <atom:link href="https://yuskesuzki.github.io/gsirdf_clone/gsi_updates.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>「富士山」など17 火山の火山基本図を公開 ～観測、測量、調査及び研究の充実等が必要な51 火山の整備が完了～</title>
+      <link>http://www.gsi.go.jp/bousaichiri/bousaichiri61061.html</link>
+      <description />
+      <pubDate>Tue, 01 Dec 2026 05:00:00 -0000</pubDate>
+      <guid isPermaLink="true">http://www.gsi.go.jp/bousaichiri/bousaichiri61061.html</guid>
+    </item>
+    <item>
       <title>電子地形図20万の表示やファイル形式が変わりました。</title>
       <link>http://www.gsi.go.jp/chizuhensyu/chizuhensyu41052.html</link>
       <description />
@@ -347,13 +354,6 @@
       <description />
       <pubDate>Thu, 02 Jul 2026 01:30:00 -0000</pubDate>
       <guid isPermaLink="true">http://www.gsi.go.jp/kihonjohochousa/kihonjohochousa41222.html</guid>
-    </item>
-    <item>
-      <title>これでわかる！身の回りの自然災害リスク　～北海道などの地形分類データ「数値地図25000（土地条件）」を公開～</title>
-      <link>http://www.gsi.go.jp/bousaichiri/lc_topic_20260701_00001.html</link>
-      <description />
-      <pubDate>Wed, 01 Jul 2026 05:00:00 -0000</pubDate>
-      <guid isPermaLink="true">http://www.gsi.go.jp/bousaichiri/lc_topic_20260701_00001.html</guid>
     </item>
   </channel>
 </rss>
