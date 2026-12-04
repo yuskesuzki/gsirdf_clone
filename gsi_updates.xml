@@ -6,6 +6,13 @@
     <description>国土地理院のRDFを自動修復したフィードです。</description>
     <atom:link href="https://yuskesuzki.github.io/gsirdf_clone/gsi_updates.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>測量法の一部改正に伴い、基本測量及び公共測量の実施・終了の公示を開始します</title>
+      <link>http://www.gsi.go.jp/KOUKYOU/kouji.html</link>
+      <description />
+      <pubDate>Thu, 03 Dec 2026 01:00:00 -0000</pubDate>
+      <guid isPermaLink="true">http://www.gsi.go.jp/KOUKYOU/kouji.html</guid>
+    </item>
+    <item>
       <title>「富士山」など17 火山の火山基本図を公開 ～観測、測量、調査及び研究の充実等が必要な51 火山の整備が完了～</title>
       <link>http://www.gsi.go.jp/bousaichiri/bousaichiri61061.html</link>
       <description />
@@ -347,13 +354,6 @@
       <description />
       <pubDate>Wed, 08 Jul 2026 06:55:00 -0000</pubDate>
       <guid isPermaLink="true">http://www.gsi.go.jp/chibankansi/chikakukansi_20260625_iwate_2.html</guid>
-    </item>
-    <item>
-      <title>【予告】地名情報で取り扱う漢字の仕様を一部変更します。</title>
-      <link>http://www.gsi.go.jp/kihonjohochousa/kihonjohochousa41222.html</link>
-      <description />
-      <pubDate>Thu, 02 Jul 2026 01:30:00 -0000</pubDate>
-      <guid isPermaLink="true">http://www.gsi.go.jp/kihonjohochousa/kihonjohochousa41222.html</guid>
     </item>
   </channel>
 </rss>
