@@ -6,6 +6,20 @@
     <description>国土地理院のRDFを自動修復したフィードです。</description>
     <atom:link href="https://yuskesuzki.github.io/gsirdf_clone/gsi_updates.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>令和8年11月の地殻変動</title>
+      <link>http://www.gsi.go.jp/WNEW/PRESS-RELEASE/2026-goudou1208.html</link>
+      <description />
+      <pubDate>Tue, 08 Dec 2026 07:00:00 -0000</pubDate>
+      <guid isPermaLink="true">http://www.gsi.go.jp/WNEW/PRESS-RELEASE/2026-goudou1208.html</guid>
+    </item>
+    <item>
+      <title>令和8年11月19日02時22分頃の熊本県天草・芦北地方の地震に伴う地殻変動</title>
+      <link>http://www.gsi.go.jp/chibankansi/chikakukansi_20261119_kumamoto.html</link>
+      <description />
+      <pubDate>Tue, 08 Dec 2026 06:59:00 -0000</pubDate>
+      <guid isPermaLink="true">http://www.gsi.go.jp/chibankansi/chikakukansi_20261119_kumamoto.html</guid>
+    </item>
+    <item>
       <title>12月9日のメンテナンスに伴うサービスの停止について</title>
       <link>http://www.gsi.go.jp/johosystem/johosystem45044.html</link>
       <description />
@@ -340,20 +354,6 @@
       <description />
       <pubDate>Thu, 09 Jul 2026 00:00:00 -0000</pubDate>
       <guid isPermaLink="true">http://www.gsi.go.jp/LAW/SHIKEN/shikakuseido20260709_00002.html</guid>
-    </item>
-    <item>
-      <title>令和8年6月の地殻変動</title>
-      <link>http://www.gsi.go.jp/WNEW/PRESS-RELEASE/2026-goudou0708.html</link>
-      <description />
-      <pubDate>Wed, 08 Jul 2026 07:00:00 -0000</pubDate>
-      <guid isPermaLink="true">http://www.gsi.go.jp/WNEW/PRESS-RELEASE/2026-goudou0708.html</guid>
-    </item>
-    <item>
-      <title>令和8年6月25日7時30分頃の岩手県沖の地震に伴う地殻変動（第2報）</title>
-      <link>http://www.gsi.go.jp/chibankansi/chikakukansi_20260625_iwate_2.html</link>
-      <description />
-      <pubDate>Wed, 08 Jul 2026 06:55:00 -0000</pubDate>
-      <guid isPermaLink="true">http://www.gsi.go.jp/chibankansi/chikakukansi_20260625_iwate_2.html</guid>
     </item>
   </channel>
 </rss>
