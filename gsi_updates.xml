@@ -6,6 +6,13 @@
     <description>国土地理院のRDFを自動修復したフィードです。</description>
     <atom:link href="https://yuskesuzki.github.io/gsirdf_clone/gsi_updates.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>令和8年12月14日 地理空間情報に関する各サービスの一時停止に関するお知らせ</title>
+      <link>http://www.gsi.go.jp/MAP/service_notice_00002.html</link>
+      <description />
+      <pubDate>Fri, 11 Dec 2026 08:00:00 -0000</pubDate>
+      <guid isPermaLink="true">http://www.gsi.go.jp/MAP/service_notice_00002.html</guid>
+    </item>
+    <item>
       <title>令和8年11月の地殻変動</title>
       <link>http://www.gsi.go.jp/WNEW/PRESS-RELEASE/2026-goudou1208.html</link>
       <description />
@@ -347,13 +354,6 @@
       <description />
       <pubDate>Fri, 10 Jul 2026 04:30:00 -0000</pubDate>
       <guid isPermaLink="true">http://www.gsi.go.jp/GSI/RECRUIT/202607openseminar.html</guid>
-    </item>
-    <item>
-      <title>令和８年測量士試験の合格者を発表</title>
-      <link>http://www.gsi.go.jp/LAW/SHIKEN/shikakuseido20260709_00002.html</link>
-      <description />
-      <pubDate>Thu, 09 Jul 2026 00:00:00 -0000</pubDate>
-      <guid isPermaLink="true">http://www.gsi.go.jp/LAW/SHIKEN/shikakuseido20260709_00002.html</guid>
     </item>
   </channel>
 </rss>
