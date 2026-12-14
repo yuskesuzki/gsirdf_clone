@@ -6,10 +6,10 @@
     <description>国土地理院のRDFを自動修復したフィードです。</description>
     <atom:link href="https://yuskesuzki.github.io/gsirdf_clone/gsi_updates.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>令和8年12月14日 地理空間情報に関する各サービスの一時停止に関するお知らせ</title>
+      <title>令和8年12月14日 地理空間情報に関する各サービスの再開に関するお知らせ</title>
       <link>http://www.gsi.go.jp/MAP/service_notice_00002.html</link>
       <description />
-      <pubDate>Fri, 11 Dec 2026 08:00:00 -0000</pubDate>
+      <pubDate>Mon, 14 Dec 2026 05:00:00 -0000</pubDate>
       <guid isPermaLink="true">http://www.gsi.go.jp/MAP/service_notice_00002.html</guid>
     </item>
     <item>
