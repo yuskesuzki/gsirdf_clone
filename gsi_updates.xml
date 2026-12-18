@@ -6,11 +6,25 @@
     <description>国土地理院のRDFを自動修復したフィードです。</description>
     <atom:link href="https://yuskesuzki.github.io/gsirdf_clone/gsi_updates.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>令和8年12月14日 地理空間情報に関する各サービスの再開に関するお知らせ</title>
-      <link>http://www.gsi.go.jp/MAP/service_notice_00002.html</link>
+      <title>一部サービスの停止のお知らせ（測量計算サイト、定常時地殻変動補正サイト等）</title>
+      <link>http://www.gsi.go.jp/keikaku/keikaku41024.html</link>
       <description />
-      <pubDate>Mon, 14 Dec 2026 05:00:00 -0000</pubDate>
-      <guid isPermaLink="true">http://www.gsi.go.jp/MAP/service_notice_00002.html</guid>
+      <pubDate>Fri, 18 Dec 2026 04:36:00 -0000</pubDate>
+      <guid isPermaLink="true">http://www.gsi.go.jp/keikaku/keikaku41024.html</guid>
+    </item>
+    <item>
+      <title>国土地理院主催 オンライン説明会プログラム【第3回】国土地理院の『描く、伝える』業務特集 を開催します</title>
+      <link>http://www.gsi.go.jp/kikakuchousei/online_program.html</link>
+      <description />
+      <pubDate>Fri, 18 Dec 2026 00:40:00 -0000</pubDate>
+      <guid isPermaLink="true">http://www.gsi.go.jp/kikakuchousei/online_program.html</guid>
+    </item>
+    <item>
+      <title>令和8年10月1日時点の全国都道府県市区町村別の面積を公表</title>
+      <link>http://www.gsi.go.jp/KOKUJYOHO/MENCHO-title.htm</link>
+      <description />
+      <pubDate>Fri, 18 Dec 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="true">http://www.gsi.go.jp/KOKUJYOHO/MENCHO-title.htm</guid>
     </item>
     <item>
       <title>令和8年11月の地殻変動</title>
@@ -88,13 +102,6 @@
       <description />
       <pubDate>Wed, 25 Nov 2026 05:00:00 -0000</pubDate>
       <guid isPermaLink="true">http://www.gsi.go.jp/bousaichiri/volcano-maps-vdpf-data.html</guid>
-    </item>
-    <item>
-      <title>国土地理院主催 オンライン説明会プログラム【第2回】国土地理院の『測る』業務特集 を開催します</title>
-      <link>http://www.gsi.go.jp/kikakuchousei/online_program.html</link>
-      <description />
-      <pubDate>Mon, 16 Nov 2026 05:30:00 -0000</pubDate>
-      <guid isPermaLink="true">http://www.gsi.go.jp/kikakuchousei/online_program.html</guid>
     </item>
     <item>
       <title>50年ぶりに琵琶湖の湖底の測量を実施　～琵琶湖の保全や防災に役立つ地理空間情報を整備～</title>
@@ -186,13 +193,6 @@
       <description />
       <pubDate>Fri, 25 Sep 2026 06:00:00 -0000</pubDate>
       <guid isPermaLink="true">http://www.gsi.go.jp/kohokocho/koho699-top.html</guid>
-    </item>
-    <item>
-      <title>令和8年7月1日時点の全国都道府県市区町村別の面積を公表</title>
-      <link>http://www.gsi.go.jp/KOKUJYOHO/MENCHO-title.htm</link>
-      <description />
-      <pubDate>Fri, 25 Sep 2026 00:00:00 -0000</pubDate>
-      <guid isPermaLink="true">http://www.gsi.go.jp/KOKUJYOHO/MENCHO-title.htm</guid>
     </item>
     <item>
       <title>令和8年（2026年）台風第25号に関する情報</title>
