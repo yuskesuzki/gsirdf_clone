@@ -6,6 +6,13 @@
     <description>国土地理院のRDFを自動修復したフィードです。</description>
     <atom:link href="https://yuskesuzki.github.io/gsirdf_clone/gsi_updates.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>第30回全国児童生徒地図優秀作品展を開催　－全国の優秀作品から「国土交通大臣賞」、「文部科学大臣賞」、「審査員特別賞」を決定－</title>
+      <link>http://www.gsi.go.jp/kohokocho/kohokocho20261222_00001.html</link>
+      <description />
+      <pubDate>Tue, 22 Dec 2026 09:01:00 -0000</pubDate>
+      <guid isPermaLink="true">http://www.gsi.go.jp/kohokocho/kohokocho20261222_00001.html</guid>
+    </item>
+    <item>
       <title>活断層の位置を知ろう　～青森県等の活断層図13面を公開～</title>
       <link>http://www.gsi.go.jp/bousaichiri/afm_koukai_2026.html</link>
       <description />
@@ -347,13 +354,6 @@
       <description />
       <pubDate>Wed, 15 Jul 2026 20:00:00 -0000</pubDate>
       <guid isPermaLink="true">http://www.gsi.go.jp/gijyutukanri/gijyutukanri61020.html</guid>
-    </item>
-    <item>
-      <title>令和8年1月刊行　2万5千分１地形図「名古屋南部」の表示誤りについて</title>
-      <link>http://www.gsi.go.jp/chizuhensyu/chizuhensyu41051.html</link>
-      <description />
-      <pubDate>Wed, 15 Jul 2026 08:03:00 -0000</pubDate>
-      <guid isPermaLink="true">http://www.gsi.go.jp/chizuhensyu/chizuhensyu41051.html</guid>
     </item>
   </channel>
 </rss>
