@@ -6,6 +6,27 @@
     <description>国土地理院のRDFを自動修復したフィードです。</description>
     <atom:link href="https://yuskesuzki.github.io/gsirdf_clone/gsi_updates.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>指名停止措置について</title>
+      <link>http://www.gsi.go.jp/SERVICE/keiyaku/keiyaku61019.html</link>
+      <description />
+      <pubDate>Thu, 24 Dec 2026 05:00:00 -0000</pubDate>
+      <guid isPermaLink="true">http://www.gsi.go.jp/SERVICE/keiyaku/keiyaku61019.html</guid>
+    </item>
+    <item>
+      <title>点群データの刊行範囲を拡大　～近畿・中国・九州地方及び沖縄県で初めての刊行～</title>
+      <link>http://www.gsi.go.jp/gazochosa/gazochosa61011.html</link>
+      <description />
+      <pubDate>Thu, 24 Dec 2026 05:00:00 -0000</pubDate>
+      <guid isPermaLink="true">http://www.gsi.go.jp/gazochosa/gazochosa61011.html</guid>
+    </item>
+    <item>
+      <title>5市区町村7基の自然災害伝承碑を追加し、全国で693市区町村2,523基を公開</title>
+      <link>http://www.gsi.go.jp/bousaichiri/denshouhi.html</link>
+      <description />
+      <pubDate>Thu, 24 Dec 2026 00:00:00 -0000</pubDate>
+      <guid isPermaLink="true">http://www.gsi.go.jp/bousaichiri/denshouhi.html</guid>
+    </item>
+    <item>
       <title>第30回全国児童生徒地図優秀作品展を開催　－全国の優秀作品から「国土交通大臣賞」、「文部科学大臣賞」、「審査員特別賞」を決定－</title>
       <link>http://www.gsi.go.jp/kohokocho/kohokocho20261222_00001.html</link>
       <description />
@@ -333,27 +354,6 @@
       <description />
       <pubDate>Wed, 29 Jul 2026 00:22:00 -0000</pubDate>
       <guid isPermaLink="true">http://www.gsi.go.jp/cais/topic20260728_kumamoto.html</guid>
-    </item>
-    <item>
-      <title>令和8年熊本地震に伴う地殻変動（暫定）</title>
-      <link>http://www.gsi.go.jp/chibankansi/chikakukansi_20260728_kumamoto.html</link>
-      <description />
-      <pubDate>Tue, 28 Jul 2026 11:15:00 -0000</pubDate>
-      <guid isPermaLink="true">http://www.gsi.go.jp/chibankansi/chikakukansi_20260728_kumamoto.html</guid>
-    </item>
-    <item>
-      <title>国土地理院広報第６９７号</title>
-      <link>http://www.gsi.go.jp/kohokocho/koho697-top.html</link>
-      <description />
-      <pubDate>Mon, 27 Jul 2026 07:00:00 -0000</pubDate>
-      <guid isPermaLink="true">http://www.gsi.go.jp/kohokocho/koho697-top.html</guid>
-    </item>
-    <item>
-      <title>測量事業関係功労者等を表彰 ～測量技術の向上と測量事業の推進のために～</title>
-      <link>http://www.gsi.go.jp/gijyutukanri/gijyutukanri61020.html</link>
-      <description />
-      <pubDate>Wed, 15 Jul 2026 20:00:00 -0000</pubDate>
-      <guid isPermaLink="true">http://www.gsi.go.jp/gijyutukanri/gijyutukanri61020.html</guid>
     </item>
   </channel>
 </rss>
