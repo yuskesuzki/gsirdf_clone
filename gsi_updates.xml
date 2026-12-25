@@ -6,6 +6,20 @@
     <description>国土地理院のRDFを自動修復したフィードです。</description>
     <atom:link href="https://yuskesuzki.github.io/gsirdf_clone/gsi_updates.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>国土地理院広報第７０２号</title>
+      <link>http://www.gsi.go.jp/kohokocho/koho702-top.html</link>
+      <description />
+      <pubDate>Fri, 25 Dec 2026 07:00:00 -0000</pubDate>
+      <guid isPermaLink="true">http://www.gsi.go.jp/kohokocho/koho702-top.html</guid>
+    </item>
+    <item>
+      <title>令和９年度国土地理院関係予算決定概要及び令和８年度補正予算について</title>
+      <link>http://www.gsi.go.jp/kikakuchousei/r9yosan.html</link>
+      <description />
+      <pubDate>Fri, 25 Dec 2026 06:00:00 -0000</pubDate>
+      <guid isPermaLink="true">http://www.gsi.go.jp/kikakuchousei/r9yosan.html</guid>
+    </item>
+    <item>
       <title>指名停止措置について</title>
       <link>http://www.gsi.go.jp/SERVICE/keiyaku/keiyaku61019.html</link>
       <description />
@@ -340,20 +354,6 @@
       <description />
       <pubDate>Fri, 31 Jul 2026 00:00:00 -0000</pubDate>
       <guid isPermaLink="true">http://www.gsi.go.jp/gazochosa/gazochosa41022.html</guid>
-    </item>
-    <item>
-      <title>令和8年熊本地震に伴う地殻変動（第2報）</title>
-      <link>http://www.gsi.go.jp/chibankansi/chikakukansi_20260728_kumamoto_2.html</link>
-      <description />
-      <pubDate>Wed, 29 Jul 2026 03:34:00 -0000</pubDate>
-      <guid isPermaLink="true">http://www.gsi.go.jp/chibankansi/chikakukansi_20260728_kumamoto_2.html</guid>
-    </item>
-    <item>
-      <title>令和８年熊本地震の震源断層モデル（暫定）</title>
-      <link>http://www.gsi.go.jp/cais/topic20260728_kumamoto.html</link>
-      <description />
-      <pubDate>Wed, 29 Jul 2026 00:22:00 -0000</pubDate>
-      <guid isPermaLink="true">http://www.gsi.go.jp/cais/topic20260728_kumamoto.html</guid>
     </item>
   </channel>
 </rss>
